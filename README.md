@@ -11,6 +11,10 @@ One-page recruiting site for **SUTR**, Server 2296, *Last War: Survival*.
 
 Not sure how to change something? Open an issue with the **Content change** template and describe what you want.
 
+## Asking Claude
+
+If you have write access, mention `@claude` in an issue or comment, for example: "@claude change the minimum power to 40M". Claude replies on the issue and opens a pull request with the change. Review it, merge it, and the site updates.
+
 ## Layout
 
 | Path | What it is |
