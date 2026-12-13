@@ -9,11 +9,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#12140f}
+.page-bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(18,20,15,.78),rgba(18,20,15,.9)),url(sutr-crew.jpg) center top/cover no-repeat}
 a{color:#f5a524}a:hover{color:#ffc35c}
 </style>
 </head>
 <body>
-<div style="min-height: 100vh; background: #12140f; color: #e8e6df; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div class="page-bg" aria-hidden="true"></div>
+<div style="min-height: 100vh; background: transparent; color: #e8e6df; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
 <header style="border-bottom: 1px solid #2b2f24">
 <div style="max-width: 1180px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
@@ -31,7 +33,7 @@ a{color:#f5a524}a:hover{color:#ffc35c}
 </div>
 </header>
 
-<section id="top" style="position: relative; overflow: hidden; background: radial-gradient(circle at 75% 30%, #2a2f1f 0%, #12140f 60%)">
+<section id="top" style="position: relative; overflow: hidden; background: radial-gradient(circle at 75% 30%, rgba(42,47,31,.35) 0%, rgba(18,20,15,.25) 60%)">
 <div style="max-width: 1180px; margin: 0 auto; padding: 96px 24px 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #f5a524">Last War: Survival · Server 2296</p>
@@ -76,7 +78,7 @@ a{color:#f5a524}a:hover{color:#ffc35c}
 </div>
 </section>
 
-<section id="events" style="background: #181a13; border-top: 1px solid #2b2f24">
+<section id="events" style="background: rgba(24,26,19,.82); border-top: 1px solid #2b2f24">
 <div style="max-width: 1180px; margin: 0 auto; padding: 88px 24px">
 <p style="margin: 0 0 10px; font-size: 14px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #f5a524">What we fight in</p>
 <h2 style="margin: 0 0 40px; font-family: Oswald, sans-serif; font-size: 48px; line-height: 1.05; text-transform: uppercase">Our weekly battle plan</h2>
@@ -118,7 +120,7 @@ a{color:#f5a524}a:hover{color:#ffc35c}
 </div>
 </section>
 
-<section id="join" style="background: #181a13; border-top: 1px solid #2b2f24">
+<section id="join" style="background: rgba(24,26,19,.82); border-top: 1px solid #2b2f24">
 <div style="max-width: 1180px; margin: 0 auto; padding: 88px 24px">
 <p style="margin: 0 0 10px; font-size: 14px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #f5a524">How to join</p>
 <h2 style="margin: 0 0 40px; font-family: Oswald, sans-serif; font-size: 48px; line-height: 1.05; text-transform: uppercase">Three steps in</h2>
